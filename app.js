@@ -2,8 +2,8 @@ const APP_VERSION = "Ver.1.13";
 const TARGET_SAMPLE_RATE = 44100;
 
 // iOSのメモリピークを抑える軽量出力設定
-const OUTPUT_SAMPLE_RATE = 22050;
-const OUTPUT_CHANNELS = 1;
+const OUTPUT_SAMPLE_RATE = 44100;
+const OUTPUT_CHANNELS = 2;
 
 // 1段階目のダウンロード処理開始時に不要なバックグラウンド／ページ参照を解放
 const RELEASE_BACKGROUND_ON_DOWNLOAD = true;
